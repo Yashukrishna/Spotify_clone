@@ -1,0 +1,293 @@
+body{
+    font-family: "Montserrat", serif;
+    margin: 0;
+    background-color: black;
+    color: white;
+    
+}
+.main{
+    display: flex;
+    overflow: hidden;
+    height: 100vh;
+    margin: 0.5rem;
+}
+.sidebar{
+    background-color:#000;
+    width: 300px;
+    border-radius: 1rem;
+    overflow: auto;
+    margin-right: 0.5rem;
+}
+.main-content{
+    background-color: #121212;
+    flex:1;
+    border-radius: 1rem;
+    overflow: auto;
+    padding: 0 1.5rem 0 1.5rem;
+}
+.music-player {
+    background-color: black;
+    position:fixed;
+    bottom: 0;
+    width: 100%;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Ensures it stays on top of other content */
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.nav{
+    background-color: #121212;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100px;
+    padding: 0.5rem 0.75rem;
+}
+.nav-option{
+    line-height: 40px;
+    opacity: 0.7;
+    padding: 0.5rem 0.75rem;
+}
+.nav-option:hover{
+    
+    opacity:1;
+}
+.nav-option i{
+    font-size: 1.25rem;
+    
+}
+.nav-option a{
+    font-size: 1rem;
+    margin-left:1rem;
+}
+.library{
+    background-color: #121212;
+    border-radius: 1rem;
+    height: 100%;
+    margin-top: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    padding: 0.5rem;
+}
+.options{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+.lib-option img{
+    height: 1.25rem;
+    width: 1.25rem;
+    
+}
+.icons{
+    font-size: 1.25rem;
+    display: flex;
+}
+.icons i{
+    opacity: 0.7;
+    margin-right:1rem ;   
+}
+.icons i:hover{
+    opacity: 1;
+}
+.box{
+    height: 8rem;
+    background-color: #232323;
+    border-radius: 0.75rem;
+    margin: 0.5rem 0 0.75rem 0;
+    padding: 0.5rem 0.5rem;
+}
+.box-p1{
+    font-size: 1rem;
+    font-weight: 500;
+}
+.box-p2{
+    font-size: 0.75rem;
+    opacity: 0.9;
+}
+.badge{
+    background-color: white;
+    border: none;
+    border-radius: 100px;
+    padding:0.25rem 1rem ;
+    font-weight: 700;
+    height: 2rem;
+    width: fit-content;
+}
+.sticky-nav{
+    position: sticky;
+    top: 0;
+    background-color: #121212;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0 1rem 0;
+    z-index: 1;
+}
+.sticky-nav-icons{
+    margin-left: 0.75rem;
+}
+.sticky-nav-icons img{
+    background-color: #232323;
+    border-radius: 50%;
+    opacity: 0.7;
+    margin-right: 0.5rem;
+    
+}
+.sticky-nav-options{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-item{
+    margin-right: 1rem;
+   
+}
+.dark-badge{
+    background-color: black;
+    color: white;
+}
+@media (max-width:800px) {
+    .hide{
+        display: none;
+    }
+}
+.card{
+    background-color: #232323;
+    width: 150px;
+    border-radius: 0.25rem;
+    padding:1rem ;
+    margin-left: 2rem;
+    margin-top: 1rem;
+
+    
+}
+.card-img{
+    width: 100%;
+    border-radius: 0.25rem;
+}
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+.card-tittle{
+    font-weight: 600;
+}
+.card-info{
+    font-size:0.75rem ;
+    opacity: 0.75;
+}
+.footer{
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.line{
+    border-top: 1px solid white;
+    width: 90%;
+    height: 50%;
+}
+.album{
+    width:250px;
+    display: flex;
+   
+}
+.imgf img{
+    width:50px;
+    height: 50px;
+    margin: 0.5rem 0.5rem 0.5rem;
+}
+.cont{
+    font-size: 0.75rem;
+    margin-left:0.25rem ;
+    opacity: 0.8;
+}
+.album-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.25rem 1rem;
+    
+}
+.icon-a{
+    padding-right: 0.75rem;  
+    opacity: 0.8; 
+}
+.icon-a:hover{
+    opacity: 1;
+}
+.player{
+    width: 50%;
+}
+.control{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem;
+    margin-right: 0;
+}
+.pl-i{
+    padding: 0.5rem;
+    opacity: 0.8;
+    margin-right: 0.15rem;
+}
+.pl-i:hover{
+    opacity: 1;
+}
+.player-control-icon{
+    height:  1rem;
+    margin-left: 1.5rem;
+    opacity: 0.7;
+}
+.player-controls{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.player-control-icon:hover{
+    opacity: 1;
+}
+.playback-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Style for the range input (progress bar) */
+.progress-bar {
+    -webkit-appearance: none; /* Removes default styling for webkit browsers */
+    appearance: none;
+    width: 75%; /* Or set to the desired width */
+    height: 0.1rem;
+    background-color:transparent;
+    border-radius: 100px;
+}
+
+/* Style for the slider track */
+.progress-bar::-webkit-slider-runnable-track {
+    background-color: #ddd;
+    border-radius: 100px;
+    height: 0.1rem;
+}
+
+/* Style for the slider thumb */
+.progress-bar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: lightgreen;
+    border-radius: 50%; /* Optional: Makes the thumb circular */
+    margin-top: -6px; /* Aligns the thumb properly with the track */
+}
+
